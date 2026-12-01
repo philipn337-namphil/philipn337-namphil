@@ -48,12 +48,6 @@ Interested in **AI · Data · Computer Vision · Backend · Cloud Computing · I
 | [**온동네 AI**](https://github.com/On-Dongnae/On-Dongnae_AI) | **AI 서버**<br>(세모톤 1팀) | 🏆 세모톤 AI/SW 융합해커톤 장려상. 동네 환경 미션 플랫폼에서 인증 사진을 CLIP·YOLOv8·Logistic Regression 앙상블로 판정하고, 날씨에 맞춘 히든 미션을 매일 자동 발행하는 워커를 구현했습니다 (FastAPI · APScheduler · AWS S3 · Docker) |
 | [**충북 지역소멸 대응 AI 시뮬레이터**](https://github.com/philipn337-namphil/KHUBA_OB_Project) | **PM · 앱 개발**<br>(KHUDA) | 충북 읍·면·동 146곳의 다음 해 순이동률을 XGBoost로 예측하고, SHAP 해석과 정책 What-if 시뮬레이션을 제공하는 Streamlit 앱 |
 | [**Cost Compass**](https://github.com/philipn337-namphil/cost_compass_maker_movement) | **개인 과제**<br>(기획·구현·보고서) | 교육용 크레딧이 걱정되는 학생을 위해 AWS 인프라 설계안들의 월 비용을 배포 전에 비교하는 도구. RDS 확장 지원 요금(월 $175)을 발견했습니다 (OpenTofu · Infracost · Streamlit) |
-| [**문서 요약 & 키워드 추출기**](https://github.com/philipn337-namphil/opensource_HW2) | **개인 과제**<br>(풀스택) | txt·pdf 문서에서 3줄 요약과 키워드 5개를 뽑는 풀스택 웹앱. Docker Compose + Nginx, GitHub Actions CI/CD (React · FastAPI) |
-| [**LG Aimers Phase 2**](https://github.com/philipn337-namphil/LG_Aimers) | **개인 작업 전체**<br>(팀 내 각자 진행) | Trackman 투구 데이터 기반 예측 모델. CatBoost에 확률 보정을 더했고, 데이터 누수 점검과 검증 실험을 했습니다 |
-| [**CV 하네스 스터디**](https://github.com/philipn337-namphil/CV_project_harness_practice) | **1인 스터디** | 무단 투기 탐지 프로젝트를 소재로 AI 에이전트 개발 하네스를 연습했습니다 |
-| [**Microservice Programming Labs**](https://github.com/philipn337-namphil/micro_service_programming_lab) | **수업 실습** | Docker · Docker Compose · Volume · Jenkins 실습 기록 |
-| [**컴백 예측 토이 프로젝트**](https://github.com/philipn337-namphil/toy_project_comeback_predictor) | **팀원**<br>(KHUDA 토이 프로젝트 1조) | Spotify 차트·오디오 특성 데이터를 활용한 ML 토이 프로젝트 |
-| [**KHUDA 9기 ML 스터디**](https://github.com/philipn337-namphil/khuda_9_ml_roomescape) | **학회 스터디** | KHUDA 9기 머신러닝 주차별 학습 기록 |
 
 ---
 
