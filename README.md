@@ -8,6 +8,19 @@ Interested in **AI · Data · Computer Vision · Backend · Cloud Computing · I
 
 ---
 
+## 🏃 Activity
+
+| 기간 | 활동 |
+|---|---|
+| 2023.03 ~ | **Kyung Hee University**, College of Software Convergence |
+| 2026.01 ~ | 소프트웨어융합대학 학생회 **운영관리팀장** |
+| 2026.07 ~ | 경희대학교 데이터분석&AI 학회 **KHUDA 기획부장** |
+| 2026.07 ~ | 경희대학교 **ASBG 4기** 멤버 |
+| 2026.07 ~ 09 | **LG Aimers 9기** 수료 |
+| 2026.09 ~ 10 | 네이버클라우드 **Cloud Literacy** 교육과정 수료 |
+
+---
+
 ## 🏆 Awards
 
 - **2026 세모톤 AI/SW 융합해커톤 장려상**(2026.04)
